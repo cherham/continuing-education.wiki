@@ -1,1 +1,1 @@
-Welcome to this wonderful world of learning!  
+A wonderful world of learning!  
